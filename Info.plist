@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.local.apple-reminder-mcp</string>
+    <key>CFBundleName</key>
+    <string>apple-reminder-mcp</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>apple-reminder-mcp needs access to Apple Reminders to read and manage your reminders.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>apple-reminder-mcp needs full access to Apple Reminders to read, create, update, and delete reminders and lists.</string>
+</dict>
+</plist>
