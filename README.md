@@ -46,7 +46,7 @@ On first tool call, macOS will prompt for Reminders access. If denied, grant acc
 {
   "mcpServers": {
     "apple-reminders": {
-      "command": "/Users/bat3man/Desktop/Workarea/apple-reminder-mcp/target/release/apple-reminder-mcp"
+      "command": "/path/to/apple-reminder-mcp/target/release/apple-reminder-mcp"
     }
   }
 }
@@ -60,7 +60,7 @@ Pass `--confirm-delete` to require explicit human-in-the-loop confirmation via M
 {
   "mcpServers": {
     "apple-reminders": {
-      "command": "/Users/bat3man/Desktop/Workarea/apple-reminder-mcp/target/release/apple-reminder-mcp",
+      "command": "/path/to/apple-reminder-mcp/target/release/apple-reminder-mcp",
       "args": ["--confirm-delete"]
     }
   }
