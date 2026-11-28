@@ -1,6 +1,6 @@
 # apple-reminder-mcp
 
-A clean, concise MCP (Model Context Protocol) server for **Apple Reminders** on macOS, written in Rust using the official [`rmcp`](https://crates.io/crates/rmcp) SDK and native macOS **EventKit** ([`objc2-event-kit`](https://crates.io/crates/objc2-event-kit)).
+An MCP (Model Context Protocol) server for **Apple Reminders** on macOS, written in Rust using the official [`rmcp`](https://crates.io/crates/rmcp) SDK and native macOS **EventKit** ([`objc2-event-kit`](https://crates.io/crates/objc2-event-kit)).
 
 ## Features
 

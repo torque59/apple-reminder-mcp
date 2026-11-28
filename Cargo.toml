@@ -2,7 +2,7 @@
 name = "apple-reminder-mcp"
 version = "0.1.0"
 edition = "2021"
-description = "Concise MCP server for Apple Reminders on macOS using native EventKit"
+description = "MCP server for Apple Reminders on macOS using native EventKit"
 
 [dependencies]
 anyhow = "1"
